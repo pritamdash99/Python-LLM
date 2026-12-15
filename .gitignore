@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+#Environment Files
+.env
+*.env
+.env.*
+!.env.example
