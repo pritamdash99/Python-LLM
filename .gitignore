@@ -227,3 +227,6 @@ __marimo__/
 *.env
 .env.*
 !.env.example
+
+# Saved model artifact
+Part 1 - Transformers/Part 2 - Hugging Face/my_saved_models/model.safetensors
