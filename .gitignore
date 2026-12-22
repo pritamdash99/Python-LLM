@@ -233,3 +233,6 @@ Part 1 - Transformers/Part 2 - Hugging Face/my_saved_models/model.safetensors
 
 # XLNet training output
 Part 1 - Transformers/Part 4 - XLNet/test_trainer/
+
+# XLNet fine-tuned model artifacts
+Part 1 - Transformers/Part 4 - XLNet/fine_tuned_model/
