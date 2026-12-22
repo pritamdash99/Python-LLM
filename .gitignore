@@ -230,3 +230,6 @@ __marimo__/
 
 # Saved model artifact
 Part 1 - Transformers/Part 2 - Hugging Face/my_saved_models/model.safetensors
+
+# XLNet training output
+Part 1 - Transformers/Part 4 - XLNet/test_trainer/
